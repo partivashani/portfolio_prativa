@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title> Prativa Sahani Portfolio</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  background-color: #090909;
+  color: white;
+  scroll-behavior: smooth;
+}
+
+/* ---------- NAVBAR ---------- */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 40px;
+  background: rgba(0, 0, 0, 0.8);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+.logo span {
+  color: #42a5be;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  transition: right 0.4s ease-in-out;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  position: relative;
+  transition: 0.3s;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #007bff;
+  transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+/* ---------- HERO SECTION ---------- */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: radial-gradient(circle at top, #0f2027, #000);
+  color: #fff;
+  overflow: hidden;
+}
+
+.hero-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 5%;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 50px;
+}
+
+/* TEXT */
+.hero-tag {
+  display: inline-block;
+  padding: 6px 16px;
+  margin-bottom: 20px;
+  font-size: 0.85rem;
+  border-radius: 30px;
+  background: rgba(0, 242, 255, 0.15);
+  color: #00f2ff;
+}
+
+.hero-content h1 {
+  font-size: 3.6rem;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+  background: linear-gradient(135deg, #00f2ff, #0066ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-content p {
+  color: #ccc;
+  max-width: 600px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+  font-size: 1.1rem;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 35px;
+  justify-content: left;
+  align-items: center;
+}
+
+.primary-btn {
+  padding: 15px 36px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(135deg, #00f2ff, #0066ff);
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+
+.primary-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 20px 50px rgba(0, 242, 255, 0.6);
+}
+
+.secondary-btn {
+  padding: 14px 36px;
+  border-radius: 30px;
+  border: 2px solid #00f2ff;
+  color: #00f2ff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.4s ease;
+}
+
+.secondary-btn:hover {
+  background: #00f2ff;
+  color: #000;
+}
+
+/* SOCIAL */
+.hero-socials a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 45px;
+  height: 45px;
+  margin-right: 15px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #00f2ff;
+  font-size: 1.2rem;
+  transition: 0.4s ease;
+}
+
+.hero-socials a:hover {
+  background: #00f2ff;
+  color: #000;
+  transform: translateY(-6px);
+}
+
+/* IMAGE */
+.hero-image {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 350px;
+  border-radius: 50%;
+  z-index: 2;
+  border: 6px solid rgba(255, 255, 255, 0.1);
+}
+
+/* GLOW */
+.image-glow {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, #00f2ff55, transparent 70%);
+  filter: blur(90px);
+  z-index: 1;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero-socials {
+    justify-content: center;
+  }
+
+  .hero-image img {
+    width: 260px;
+    margin-top: 40px;
+  }
+}
+
+
+
+/* ---------- ABOUT SECTION ---------- */
+.about {
+  padding: 120px 10%;
+  background: #0b0b0b;
+  color: #fff;
+}
+
+/* LAYOUT */
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* IMAGE */
+.about-image {
+  position: relative;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+  transition: 0.5s ease;
+}
+
+.about-image img:hover {
+  transform: scale(1.05);
+}
+
+/* CONTENT */
+.about-content h3 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.about-content p {
+  color: #ccc;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+/* HIGHLIGHTS */
+.about-highlights {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 35px;
+}
+
+.highlight {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px 25px;
+  border-radius: 16px;
+  text-align: center;
+  transition: 0.4s ease;
+}
+
+.highlight span {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #00f2ff;
+}
+
+.highlight p {
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.highlight:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* BUTTON */
+.about-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 32px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #00f2ff, #0066ff);
+  color: #000;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.4s ease;
+}
+
+.about-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 20px 40px rgba(0, 242, 255, 0.5);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .about-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .about-highlights {
+    justify-content: center;
+  }
+}
+
+/* ---------- PROJECT SECTION ---------- */
+.projects {
+  padding: 120px 10%;
+  background: #070707;
+  color: #fff;
+}
+
+.section-title{
+ text-align: center;
+  /* border: 2px solid red; */
+  margin-bottom: 30px;
+}
+.section-title h2 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+
+/* GRID */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* CARD */
+.project-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  cursor: pointer;
+}
+
+.project-card img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  transition: 0.6s ease;
+}
+
+/* OVERLAY */
+.project-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.85),
+    rgba(0, 0, 0, 0.2)
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 25px;
+  opacity: 0;
+  transition: 0.5s ease;
+}
+
+.project-overlay h3 {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+
+.project-overlay p {
+  font-size: 0.95rem;
+  color: #ccc;
+  margin-bottom: 15px;
+}
+
+.tech {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.tech span {
+  padding: 5px 12px;
+  font-size: 0.75rem;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* BUTTON */
+.project-overlay a {
+  width: fit-content;
+  padding: 10px 22px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #00f2ff, #0066ff);
+  color: #000;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.4s ease;
+}
+
+.project-overlay a:hover {
+  transform: scale(1.08);
+}
+
+/* HOVER EFFECTS */
+.project-card:hover img {
+  transform: scale(1.15);
+}
+
+.project-card:hover .project-overlay {
+  opacity: 1;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .projects {
+    padding: 90px 6%;
+  }
+}
+
+
+
+.skills {
+  padding: 100px 10%;
+  background: #0b0b0b;
+  text-align: center;
+  color: #fff;
+}
+
+.skills h2 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.skills-subtitle {
+  color: #aaa;
+  margin-bottom: 50px;
+  font-size: 1.1rem;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+}
+
+.skill-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 35px 20px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.skill-card i {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #00f2ff;
+}
+
+.skill-card span {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.skill-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0, 242, 255, 0.2);
+  background: linear-gradient(135deg, #00f2ff22, #0066ff22);
+}
+
+
+
+
+/* ---------- CONTACT SECTION ---------- */
+.contact {
+  padding: 120px 10%;
+  background: linear-gradient(145deg, #050505, #0b0b0b);
+  color: #fff;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* LEFT SIDE */
+.contact h2 {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.contact-info p {
+  color: #aaa;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+.info-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.info-box i {
+  font-size: 1.5rem;
+  color: #00f2ff;
+}
+
+.info-box span {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.info-box p {
+  font-size: 1rem;
+}
+
+.social-links {
+  margin-top: 40px;
+}
+
+.social-links a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 45px;
+  height: 45px;
+  margin-right: 15px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #00f2ff;
+  font-size: 1.2rem;
+  transition: 0.4s ease;
+}
+
+.social-links a:hover {
+  background: #00f2ff;
+  color: #000;
+  transform: translateY(-6px);
+}
+
+/* FORM */
+.contact-form {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(14px);
+  padding: 50px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.contact-form h3 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.input-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.input-group {
+  position: relative;
+  width: 100%;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 14px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+}
+
+.input-group textarea {
+  resize: none;
+  height: 140px;
+}
+
+.input-group label {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #aaa;
+  transition: 0.3s ease;
+  pointer-events: none;
+  background: #070707;
+  padding: 0 6px;
+}
+
+.input-group textarea + label {
+  top: 20px;
+  transform: none;
+}
+
+.input-group input:focus + label,
+.input-group textarea:focus + label,
+.input-group input:valid + label,
+.input-group textarea:valid + label {
+  top: -8px;
+  font-size: 0.75rem;
+  color: #00f2ff;
+}
+
+button {
+  margin-top: 15px;
+  padding: 15px 40px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(135deg, #00f2ff, #0066ff);
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 20px 50px rgba(0, 242, 255, 0.5);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+
+  .contact {
+    padding: 80px 6%;
+  }
+}
+
+
+/* ---------- FOOTER ---------- */
+footer {
+  background-color: #0a0a0a;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer h3 {
+  font-size: 22px;
+}
+
+.social-icons {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-icons a {
+  color: #007bff;
+  background-color: white;
+  padding: 8px;
+  border-radius: 50%;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+/* ---------- ANIMATIONS ---------- */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+@media screen and (max-width: 900px) {
+  nav {
+    padding: 20px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 220px;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.95);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .about {
+    text-align: center;
+  }
+
+  .input-row {
+    flex-direction: column;
+  }
+
+  .project-card {
+    width: 90%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ---------- NAVBAR ---------- -->
+<nav>
+  <div class="logo">Prativa<span> Sahani</span></div>
+  <div class="menu-toggle" id="menuToggle" onclick="toggleMenu()">☰</div>
+  <div class="nav-links" id="navLinks">
+    <a href="#home" onclick="closeMenu()">Home</a>
+    <a href="#about" onclick="closeMenu()">About</a>
+    <a href="#skills" onclick="closeMenu()">Skills</a>
+    <a href="#projects" onclick="closeMenu()">Projects</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+  </div>
+</nav>
+
+<!-- ---------- HERO SECTION ---------- -->
+<section class="hero" id="home">
+  <div class="hero-container">
+
+    <!-- LEFT CONTENT -->
+    <div class="hero-content">
+      <span class="hero-tag">Frontend Developer</span>
+
+      <h1>
+        Hi, I’m <span>Prativa Sahani</span>
+      </h1>
+
+      <p>
+        I design and build modern, user-friendly web interfaces with
+        clean UI/UX, smooth animations, and scalable frontend solutions.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="primary-btn"
+          onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">
+          View Projects
+        </button>
+
+        <a href="#contact" class="secondary-btn">
+          Contact Me
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="hero-image">
+      <div class="image-glow"></div>
+      <img src="./Image/picture.png" alt="Prativa Sahani">
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- ---------- ABOUT SECTION ---------- -->
+<section class="about" id="about">
+
+  <!-- Section Title -->
+  <div class="section-title">
+    <h2>About Me</h2>
+    <p>Who I am & what I do</p>
+    <span class="title-line"></span>
+  </div>
+
+  <div class="about-container">
+
+    <!-- IMAGE -->
+    <div class="about-image">
+      <img src="./Image/picture3.png" alt="Prativa - Frontend Developer">
+    </div>
+
+    <!-- CONTENT -->
+    <div class="about-content">
+      <h3>Frontend Developer & UI Designer</h3>
+      <p>
+        Hello! I'm <strong>Prativa</strong>, a frontend developer specializing in
+        modern UI/UX, performance optimization, and smooth animations.
+        I enjoy transforming ideas into elegant, functional web interfaces
+        that provide great user experiences.
+      </p>
+
+      <!-- HIGHLIGHTS -->
+      <div class="about-highlights">
+        <div class="highlight">
+          <span>2+</span>
+          <p>Years Experience</p>
+        </div>
+
+        <div class="highlight">
+          <span>20+</span>
+          <p>Projects Completed</p>
+        </div>
+
+        <div class="highlight">
+          <span>100%</span>
+          <p>Client Satisfaction</p>
+        </div>
+      </div>
+
+      <a href="#contact" class="about-btn">
+        Contact Me <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ---------- SKILLS SECTION ---------- -->
+<section class="skills" id="skills">
+  <h2>My Skills</h2>
+  <p class="skills-subtitle">Technologies I work with</p>
+
+  <div class="skills-grid">
+    <div class="skill-card">
+      <i class="fab fa-html5"></i>
+      <span>HTML</span>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-css3-alt"></i>
+      <span>CSS</span>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-js"></i>
+      <span>JavaScript</span>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-react"></i>
+      <span>React JS</span>
+    </div>
+
+    <div class="skill-card">
+      <i class="fas fa-wind"></i>
+      <span>Tailwind</span>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-figma"></i>
+      <span>Figma</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- ---------- PROJECTS SECTION ---------- -->
+<section class="projects" id="projects">
+
+  <!-- Section Title -->
+  <div class="section-title">
+    <h2>My Projects</h2>
+    <p>Some of my recent work and creative projects</p>
+    <span class="title-line"></span>
+  </div>
+
+  <!-- Projects Grid -->
+  <div class="project-grid">
+
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1503264116251-35a269479413" alt="Portfolio Website">
+      <div class="project-overlay">
+        <h3>Portfolio Website</h3>
+        <p>Personal responsive portfolio built with modern UI</p>
+        <div class="tech">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JS</span>
+        </div>
+        <a href="#" target="_blank">View Project</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Agency Landing Page">
+      <div class="project-overlay">
+        <h3>Agency Landing Page</h3>
+        <p>High-converting landing page for digital agency</p>
+        <div class="tech">
+          <span>React</span>
+          <span>Tailwind</span>
+        </div>
+        <a href="#" target="_blank">View Project</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b" alt="Dashboard Design">
+      <div class="project-overlay">
+        <h3>Dashboard Design</h3>
+        <p>Admin dashboard UI with charts & analytics</p>
+        <div class="tech">
+          <span>UI/UX</span>
+          <span>Figma</span>
+        </div>
+        <a href="#" target="_blank">View Project</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- ---------- CONTACT SECTION ---------- -->
+<section class="contact" id="contact">
+   <h2>My Contacts</h2>
+  <div class="contact-container">
+    
+    <!-- LEFT INFO -->
+    <div class="contact-info">
+      <h2>Let’s Connect</h2>
+      <p>
+        Have a project in mind or looking for a frontend developer?
+        Feel free to reach out — I’m always open to discussing new ideas,
+        creative projects, or opportunities.
+      </p>
+
+      <div class="info-box">
+        <i class="fas fa-envelope"></i>
+        <div>
+          <span>Email</span>
+          <p>yourname@email.com</p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <i class="fas fa-phone"></i>
+        <div>
+          <span>Phone</span>
+          <p>+977 98XXXXXXXX</p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <i class="fas fa-map-marker-alt"></i>
+        <div>
+          <span>Location</span>
+          <p>Nepal</p>
+        </div>
+      </div>
+
+      <div class="social-links">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-behance"></i></a>
+      </div>
+    </div>
+
+    <!-- RIGHT FORM -->
+    <form class="contact-form" onsubmit="alert('Thank you for reaching out!'); return false;">
+      <h3>Send a Message</h3>
+
+      <div class="input-row">
+        <div class="input-group">
+          <input type="text" required />
+          <label>Your Name</label>
+        </div>
+
+        <div class="input-group">
+          <input type="email" required />
+          <label>Your Email</label>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <textarea required></textarea>
+        <label>Your Message</label>
+      </div>
+
+      <button type="submit">
+        Send Message <i class="fas fa-paper-plane"></i>
+      </button>
+    </form>
+
+  </div>
+</section>
+
+
+<!-- ---------- FOOTER ---------- -->
+<footer>
+  <h3>Let's Connect</h3>
+  <div class="social-icons">
+    <a href="#"><i>🌐</i></a>
+    <a href="#"><i>💼</i></a>
+    <a href="#"><i>📸</i></a>
+  </div>
+  <p style="margin-top:15px; color:#aaa;">© 2025 Pari Sahani. All rights reserved.</p>
+</footer>
+
+<script>
+function toggleMenu() {
+  const navLinks = document.getElementById('navLinks');
+  const menuToggle = document.getElementById('menuToggle');
+  navLinks.classList.toggle('active');
+  menuToggle.textContent = navLinks.classList.contains('active') ? '✖' : '☰';
+}
+
+function closeMenu() {
+  const navLinks = document.getElementById('navLinks');
+  const menuToggle = document.getElementById('menuToggle');
+  navLinks.classList.remove('active');
+  menuToggle.textContent = '☰';
+}
+
+// fade-in animation on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+});
+document.querySelectorAll('.about-content').forEach((el) => observer.observe(el));
+</script>
+
+</body>
+</html>
